@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap'); */
+/* @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap'); */
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+a{
+  text-decoration: none;
+  color: gold;
+}
+
+.tablerow {
+  background-color: #16171a;
+  cursor: pointer;
+  font-family: montserrat;
+}
+
+.tablerow:hover{
+  background-color: #242424;
+}
+
+.pagination{
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 20;
+  background-color: rgba(49, 51, 54, 1);
+}
+
+.coin-container{
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px ;
+}
+
+.sidebar{
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 25;
+  border-right: 2px solid gray; 
+  align-self: self-start;
+}
+
+.coin-heading{
+  
+  font-weight: bolder;
+  margin-bottom: 20;
+  font-family: 'Montserrat';
+}
+
+.description{
+  width: 92%;
+  font-family: 'Montserrat';
+  padding: 40;
+  padding-bottom: 45;
+  padding-top: 15;
+  text-align: justify;
+}
+
+.market-data{
+  align-self: center;
+  padding: 10;
+  padding-top: 10;
+  width: 100%;
+
+}
+
+.info-container{
+  width: 75%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 25;
+  padding: 40;
+}
+
+.select-button{
+  border: 1px solid gold;
+  border-radius: 5;
+  padding: 20;
+  padding-left: 20;
+  padding-right: 20;
+  font-family: 'Montserrat';
+  cursor: pointer;
+  /* background-color:; */
+  /* color: ; */
+  /* font-weight: ; */
+  width: 20%;
+  height: 45px;
+  margin: 15px;
+  text-align: center;
+}
+
+.select-button:hover{
+  background-color: gold;
+  color: black;
+}
